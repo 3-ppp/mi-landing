@@ -3,50 +3,248 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mi primera página</title>
+    <title>Pedro — Portfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
     <style>
-      /* Reseteo básico */
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
+      html {
+        scroll-behavior: smooth;
       }
 
-      /* Fondo y fuente del cuerpo */
-      body {
-        min-height: 100vh;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        background-color: #f5f5f5;
-        font-family: system-ui, sans-serif;
+      .btn {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      }
+      .btn:active {
+        transform: translateY(0);
+        box-shadow: none;
       }
 
-      /* Contenedor central */
-      main {
-        text-align: center;
+      .card {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
       }
-
-      /* Título principal */
-      h1 {
-        font-size: 3rem;
-        color: #2563eb;
-        margin-bottom: 0.5rem;
-      }
-
-      /* Subtítulo */
-      p {
-        font-size: 1.1rem;
-        color: #1a1a1a;
+      .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12) !important;
       }
     </style>
   </head>
   <body>
-    <!-- Contenedor principal -->
-    <main>
-      <!-- Título principal -->
-      <h1>Hola mundo</h1>
-      <p>Mi primera página web</p>
-    </main>
+
+    <!-- Navbar fija -->
+    <nav class="navbar navbar-expand-md navbar-light bg-white border-bottom shadow-sm fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Pedro</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#sobre-mi">Sobre mí</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#proyectos">Proyectos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section
+      id="hero"
+      class="d-flex align-items-center justify-content-center text-center bg-light text-dark min-vh-100"
+    >
+      <div class="container py-5">
+        <h1 class="display-2 fw-bold mb-3">Pedro</h1>
+        <p class="lead fs-4 mb-4">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        </p>
+        <a href="#contacto" class="btn btn-success btn-lg px-4">
+          Lorem ipsum
+        </a>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi" class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center">
+            <h2 class="mb-4">Lorem ipsum</h2>
+            <p class="lead text-secondary">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5">Lorem ipsum</h2>
+        <div class="row g-4">
+
+          <div class="col-sm-6 col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://picsum.photos/seed/alpha/600/300" class="card-img-top" alt="Proyecto Alpha" />
+              <div class="card-body">
+                <h5 class="card-title">Lorem ipsum alpha</h5>
+                <p class="card-text text-secondary">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Ut enim ad minim veniam, quis nostrud exercitation.
+                </p>
+              </div>
+              <div class="card-footer bg-transparent border-0">
+                <a href="#" class="btn btn-outline-success btn-sm">
+                  Ver proyecto
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://picsum.photos/seed/beta/600/300" class="card-img-top" alt="Proyecto Beta" />
+              <div class="card-body">
+                <h5 class="card-title">Lorem ipsum beta</h5>
+                <p class="card-text text-secondary">
+                  Duis aute irure dolor in reprehenderit in voluptate velit
+                  esse cillum dolore eu fugiat nulla pariatur.
+                </p>
+              </div>
+              <div class="card-footer bg-transparent border-0">
+                <a href="#" class="btn btn-outline-success btn-sm">
+                  Ver proyecto
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://picsum.photos/seed/gamma/600/300" class="card-img-top" alt="Proyecto Gamma" />
+              <div class="card-body">
+                <h5 class="card-title">Lorem ipsum gamma</h5>
+                <p class="card-text text-secondary">
+                  Excepteur sint occaecat cupidatat non proident, sunt in
+                  culpa qui officia deserunt mollit anim id est laborum.
+                </p>
+              </div>
+              <div class="card-footer bg-transparent border-0">
+                <a href="#" class="btn btn-outline-success btn-sm">
+                  Ver proyecto
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-6">
+            <h2 class="text-center mb-4">Lorem ipsum</h2>
+            <form>
+              <div class="mb-3">
+                <label for="nombre" class="form-label">Lorem</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="nombre"
+                  placeholder="Lorem ipsum"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Ipsum</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  placeholder="lorem@ipsum.com"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="mensaje" class="form-label">Dolor sit amet</label>
+                <textarea
+                  class="form-control"
+                  id="mensaje"
+                  rows="4"
+                  placeholder="Lorem ipsum dolor sit amet..."
+                ></textarea>
+              </div>
+              <div class="d-grid">
+                <button type="submit" class="btn btn-success">
+                  Lorem ipsum
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-light text-dark border-top py-4">
+      <div class="container text-center">
+        <p class="mb-2">Lorem ipsum:</p>
+        <div class="d-flex justify-content-center gap-4 fs-4">
+          <a
+            href="https://linkedin.com/in/pedro"
+            class="text-dark"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="LinkedIn"
+          >
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a
+            href="https://github.com/pedro"
+            class="text-dark"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="GitHub"
+          >
+            <i class="bi bi-github"></i>
+          </a>
+          <a
+            href="mailto:pedro@email.com"
+            class="text-dark"
+            title="Email"
+          >
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+        </div>
+        <p class="mt-3 mb-0 text-secondary small">&copy; 2026 Pedro. Lorem ipsum dolor sit amet.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
